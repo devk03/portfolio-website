@@ -28,7 +28,7 @@ const work = [
   {
     name: "SkySpecs",
     url: "https://skyspecs.com/",
-    detail: "Cut query times for turbine analytics by 80% and managed infrastructure with Terraform.",
+    detail: "Wind farm analytics, large-scale data queries, and cloud infrastructure.",
   },
 ];
 
