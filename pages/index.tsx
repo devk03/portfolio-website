@@ -28,7 +28,7 @@ const work = [
   {
     name: "SkySpecs",
     url: "https://skyspecs.com/",
-    detail: "Optimized the React UI for renewable asset management.",
+    detail: "Cut query times for turbine analytics by 80% and managed infrastructure with Terraform.",
   },
 ];
 

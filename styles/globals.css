@@ -3,16 +3,12 @@
 @tailwind utilities;
 
 .portfolio {
-  --ink: #191919;
-  --text: #404040;
-  --link: #164ea0;
   --rule: #dedede;
 
-  font-family: serif;
+  font-family: initial;
   max-width: 49rem;
   margin: 0 auto;
   padding: clamp(1.5rem, 5vw, 3.5rem) 1.25rem;
-  color: var(--text);
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
@@ -36,25 +32,18 @@
 
 .portfolio h1,
 .portfolio h2 {
-  color: var(--ink);
-  font-weight: bold;
+  font-weight: revert;
   line-height: 1.2;
 }
 
 .portfolio h1 {
   font-size: clamp(1.625rem, 6vw, 2.125rem);
   margin-bottom: 0.25rem;
-  letter-spacing: -0.025em;
 }
 
 .portfolio a {
-  color: var(--link);
-  text-decoration: underline;
-  text-underline-offset: 0.16em;
-}
-
-.portfolio a:hover {
-  color: var(--ink);
+  color: revert;
+  text-decoration: revert;
 }
 
 .portfolio section {
@@ -77,12 +66,10 @@
 .portfolio li a {
   align-self: start;
   justify-self: start;
-  font-weight: 600;
 }
 
 .portfolio li p {
   max-width: 53ch;
-  text-wrap: pretty;
 }
 
 @media (max-width: 42rem) {
