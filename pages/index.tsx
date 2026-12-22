@@ -4,6 +4,52 @@ import Image from "next/image";
 const description =
   "Dev Kunjadia, a software engineer in San Francisco. Work, projects, and contact information.";
 
+const work = [
+  {
+    name: "Palo Alto Networks",
+    url: "https://www.paloaltonetworks.com/",
+    detail: "Building AI agents for security and business intelligence.",
+  },
+  {
+    name: "Console",
+    url: "https://www.console.com/",
+    detail: "Built AI tools to help IT teams resolve employee requests.",
+  },
+  {
+    name: "Meta Superintelligence Labs",
+    url: "https://ai.meta.com/",
+    detail: "Worked on the inference control plane, model deployment, and research tools.",
+  },
+  {
+    name: "Capital One",
+    url: "https://www.capitalone.com/",
+    detail: "Worked on a distributed linter for credit card engineering teams.",
+  },
+  {
+    name: "SkySpecs",
+    url: "https://skyspecs.com/",
+    detail: "Sped up a React app for managing renewable energy assets.",
+  },
+];
+
+const projects = [
+  {
+    name: "Radiant",
+    url: "https://apps.apple.com/us/app/radiant-speaking-challenges/id6751936053",
+    detail: "Practice a speech, play it back, and get feedback.",
+  },
+  {
+    name: "iMessage Fine-Tuning",
+    url: "https://github.com/devk03/imessage-finetuning",
+    detail: "Train Qwen on your iMessage history with MLX on a Mac.",
+  },
+  {
+    name: "Dhoop",
+    url: "https://github.com/devk03/dhoop",
+    detail: "My fork of Zhoop for viewing WHOOP sleep and heart rate data offline.",
+  },
+];
+
 export default function Home() {
   return (
     <>
@@ -19,65 +65,38 @@ export default function Home() {
       </Head>
 
       <main className="portfolio">
-        <h1>Dev Kunjadia</h1>
-        <Image src="/dev-kunjadia.jpg" alt="Dev Kunjadia" width={160} height={160} priority unoptimized />
+        <header>
+          <Image src="/dev-kunjadia.jpg" alt="Dev Kunjadia" width={120} height={120} priority unoptimized />
+          <div>
+            <h1>Dev Kunjadia</h1>
+            <p>San Francisco, California</p>
+            <a href="mailto:dtkunjadia@gmail.com">dtkunjadia@gmail.com</a>
+            <nav aria-label="Social profiles">
+              <a href="https://github.com/devk03">GitHub</a>
+              <a href="https://www.linkedin.com/in/dev-kunjadia/">LinkedIn</a>
+              <a href="https://x.com/dev_kunjadia">X</a>
+            </nav>
+          </div>
+        </header>
 
-        <h2>Contact</h2>
         <p>
-          San Francisco, California<br />
-          Email: <a href="mailto:dtkunjadia@gmail.com">dtkunjadia@gmail.com</a><br />
-          <a href="https://github.com/devk03">GitHub</a><br />
-          <a href="https://www.linkedin.com/in/dev-kunjadia/">LinkedIn</a><br />
-          <a href="https://x.com/dev_kunjadia">X</a>
+          I joined Palo Alto Networks as a software engineer when it acquired Console.
+          I studied computer science at the University of Michigan.
         </p>
 
-        <h2>About</h2>
-        <p>
-          I’m a software engineer at Palo Alto Networks, which I joined when it acquired Console.
-          I studied computer science at the University of Michigan. Outside of work, I build apps
-          and spend time running, trying new restaurants, and taking care of my houseplants.
-        </p>
-
-        <h2>Work</h2>
-        <ul>
-          <li>
-            <p>
-              <strong><a href="https://www.paloaltonetworks.com/">Palo Alto Networks</a></strong><br />
-              Building AI agents for security and business intelligence.
-            </p>
-          </li>
-          <li>
-            <p>
-              <strong><a href="https://www.console.com/">Console</a></strong><br />
-              Built software that helps IT teams resolve employee requests with AI.
-            </p>
-          </li>
-          <li>
-            <p>
-              <strong><a href="https://ai.meta.com/">Meta Superintelligence Labs</a></strong><br />
-              Worked on the inference control plane, model deployment pipeline, and tools researchers used to run models.
-            </p>
-          </li>
-          <li>
-            <p>
-              <strong><a href="https://www.capitalone.com/">Capital One</a></strong><br />
-              Worked on a distributed linter that checked code across the credit card engineering team.
-            </p>
-          </li>
-          <li>
-            <p>
-              <strong><a href="https://skyspecs.com/">SkySpecs</a></strong><br />
-              Improved the performance of a React app for managing renewable energy assets.
-            </p>
-          </li>
-        </ul>
-
-        <h2>Projects</h2>
-        <ul>
-          <li><a href="https://apps.apple.com/us/app/radiant-speaking-challenges/id6751936053">Radiant</a> lets you practice a speech, replay your recording, and get feedback.</li>
-          <li><a href="https://github.com/devk03/imessage-finetuning">iMessage Fine-Tuning</a> uses MLX to train a Qwen chatbot on your iMessage history, locally on your Mac.</li>
-          <li><a href="https://github.com/devk03/dhoop">Dhoop</a> is my fork of Zhoop for comparing sleep and heart rate data from a WHOOP strap offline.</li>
-        </ul>
+        {[{ title: "Work", entries: work }, { title: "Projects", entries: projects }].map(({ title, entries }) => (
+          <section key={title}>
+            <h2>{title}</h2>
+            <ul>
+              {entries.map(({ name, url, detail }) => (
+                <li key={name}>
+                  <a href={url}>{name}</a>
+                  <p>{detail}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </main>
     </>
   );

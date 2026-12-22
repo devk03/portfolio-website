@@ -2,15 +2,92 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Restore browser defaults on the homepage after Tailwind's reset. */
 .portfolio {
-  margin: 8px;
-  font: initial;
-  color: CanvasText;
-  background: Canvas;
+  --ink: #191919;
+  --text: #404040;
+  --link: #164ea0;
+  --rule: #dedede;
+  --heading: Georgia, "Times New Roman", serif;
+
+  max-width: 49rem;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3.5rem) 1.25rem;
+  color: var(--text);
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
-.portfolio :where(h1, h2, p, ul, a, strong) {
-  all: revert;
+.portfolio header,
+.portfolio nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.portfolio header {
+  gap: clamp(0.875rem, 4vw, 1.5rem);
+  margin-bottom: 1.5rem;
+}
+
+.portfolio img {
+  width: clamp(4.75rem, 25vw, 7.5rem);
+  border-radius: 4px;
+}
+
+.portfolio h1,
+.portfolio h2 {
+  color: var(--ink);
+  font-family: var(--heading);
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.portfolio h1 {
+  font-size: clamp(1.625rem, 6vw, 2.125rem);
+  margin-bottom: 0.25rem;
+  letter-spacing: -0.025em;
+}
+
+.portfolio a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.portfolio a:hover {
+  color: var(--ink);
+}
+
+.portfolio section {
+  margin-top: 2rem;
+}
+
+.portfolio h2 {
+  font-size: 1.375rem;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.5rem;
+}
+
+.portfolio li {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: 1.25rem;
+  margin-top: 0.875rem;
+}
+
+.portfolio li a {
+  align-self: start;
+  justify-self: start;
+  font-weight: 600;
+}
+
+@media (max-width: 42rem) {
+  .portfolio li {
+    grid-template-columns: 1fr;
+    gap: 0.125rem;
+  }
+
+  .portfolio header {
+    font-size: 0.9375rem;
+  }
 }
