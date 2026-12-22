@@ -43,7 +43,7 @@ export default function Home() {
           <li>
             <p>
               <strong><a href="https://www.paloaltonetworks.com/">Palo Alto Networks</a></strong><br />
-              Directly tackling a 150B+ legacy industry.
+              We’re building AI agents for security and business intelligence.
             </p>
           </li>
           <li>
