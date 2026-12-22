@@ -74,7 +74,7 @@ export default function Home() {
 
         <h2>Projects</h2>
         <ul>
-          <li><a href="https://loshi.vercel.app/">Loshii</a> helps creators manage their client relationships.</li>
+          <li><a href="https://loshi.vercel.app/">Loshi</a> helps creators manage their client relationships.</li>
           <li><a href="https://apps.apple.com/us/app/radiant-speaking-challenges/id6751936053">Radiant</a> lets you practice a speech, replay your recording, and get feedback.</li>
           <li><a href="https://github.com/devk03/SF-Monsters">SF Mini Monsters</a> is a game about catching creatures in San Francisco neighborhoods.</li>
           <li><a href="https://github.com/devk03/dhoop">Dhoop</a> is my fork of Zhoop for comparing sleep and heart rate data from a WHOOP strap offline.</li>
