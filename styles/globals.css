@@ -70,6 +70,7 @@
 
 .portfolio li {
   display: grid;
+  font-family: initial;
   grid-template-columns: 14rem minmax(0, 1fr);
   gap: 1.25rem;
   margin-top: 0.875rem;
@@ -79,6 +80,11 @@
   align-self: start;
   justify-self: start;
   font-weight: 600;
+}
+
+.portfolio li p {
+  max-width: 53ch;
+  text-wrap: pretty;
 }
 
 @media (max-width: 42rem) {

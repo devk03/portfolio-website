@@ -8,27 +8,27 @@ const work = [
   {
     name: "Palo Alto Networks",
     url: "https://www.paloaltonetworks.com/",
-    detail: "Building AI agents for security and business intelligence.",
+    detail: "Building AI agents for security operations and BI.",
   },
   {
     name: "Console",
     url: "https://www.console.com/",
-    detail: "Built AI tools to help IT teams resolve employee requests.",
+    detail: "Automated IT ticket resolution with AI agents.",
   },
   {
     name: "Meta Superintelligence Labs",
     url: "https://ai.meta.com/",
-    detail: "Worked on the inference control plane, model deployment, and research tools.",
+    detail: "Built tools for the inference control plane and model deployment pipelines.",
   },
   {
     name: "Capital One",
     url: "https://www.capitalone.com/",
-    detail: "Worked on a distributed linter for credit card engineering teams.",
+    detail: "Contributed to a distributed linter for card services.",
   },
   {
     name: "SkySpecs",
     url: "https://skyspecs.com/",
-    detail: "Sped up a React app for managing renewable energy assets.",
+    detail: "Optimized the React UI for renewable asset management.",
   },
 ];
 
@@ -36,17 +36,17 @@ const projects = [
   {
     name: "Radiant",
     url: "https://apps.apple.com/us/app/radiant-speaking-challenges/id6751936053",
-    detail: "Practice a speech, play it back, and get feedback.",
+    detail: "30,000+ downloads · $100K+ ARR · App Store Top 150",
   },
   {
     name: "iMessage Fine-Tuning",
     url: "https://github.com/devk03/imessage-finetuning",
-    detail: "Train Qwen on your iMessage history with MLX on a Mac.",
+    detail: "Fine-tune Qwen on iMessage transcripts with MLX.",
   },
   {
     name: "Dhoop",
     url: "https://github.com/devk03/dhoop",
-    detail: "My fork of Zhoop for viewing WHOOP sleep and heart rate data offline.",
+    detail: "Zhoop fork for offline analysis of WHOOP heart rate and sleep data.",
   },
 ];
 
