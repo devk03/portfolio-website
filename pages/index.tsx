@@ -60,25 +60,23 @@ export default function Home() {
           </li>
           <li>
             <p>
-              <strong>Milieu</strong><br />
-              Built the algorithm that matched customers with skincare serums and integrated payments and shipping.
+              <strong><a href="https://www.capitalone.com/">Capital One</a></strong><br />
+              Worked on a distributed linter that checked code across the credit card engineering team.
             </p>
           </li>
           <li>
             <p>
-              <strong><a href="https://www.capitalone.com/">Capital One</a></strong><br />
-              Worked on a distributed linter that checked code across the credit card engineering team.
+              <strong><a href="https://skyspecs.com/">SkySpecs</a></strong><br />
+              Improved the performance of a React app for managing renewable energy assets.
             </p>
           </li>
         </ul>
 
         <h2>Projects</h2>
         <ul>
-          <li><a href="https://loshi.vercel.app/">Loshi</a> helps creators manage their client relationships.</li>
           <li><a href="https://apps.apple.com/us/app/radiant-speaking-challenges/id6751936053">Radiant</a> lets you practice a speech, replay your recording, and get feedback.</li>
-          <li><a href="https://github.com/devk03/SF-Monsters">SF Mini Monsters</a> is a game about catching creatures in San Francisco neighborhoods.</li>
+          <li><a href="https://github.com/devk03/imessage-finetuning">iMessage Fine-Tuning</a> uses MLX to train a Qwen chatbot on your iMessage history, locally on your Mac.</li>
           <li><a href="https://github.com/devk03/dhoop">Dhoop</a> is my fork of Zhoop for comparing sleep and heart rate data from a WHOOP strap offline.</li>
-          <li><a href="https://github.com/devk03/careledger">adeno</a> organizes a family’s medical records and notes into a timeline for caregivers.</li>
         </ul>
       </main>
     </>
