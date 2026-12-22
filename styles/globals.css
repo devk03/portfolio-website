@@ -7,8 +7,8 @@
   --text: #404040;
   --link: #164ea0;
   --rule: #dedede;
-  --heading: Georgia, "Times New Roman", serif;
 
+  font-family: serif;
   max-width: 49rem;
   margin: 0 auto;
   padding: clamp(1.5rem, 5vw, 3.5rem) 1.25rem;
@@ -37,7 +37,6 @@
 .portfolio h1,
 .portfolio h2 {
   color: var(--ink);
-  font-family: var(--heading);
   font-weight: bold;
   line-height: 1.2;
 }
@@ -70,7 +69,6 @@
 
 .portfolio li {
   display: grid;
-  font-family: initial;
   grid-template-columns: 14rem minmax(0, 1fr);
   gap: 1.25rem;
   margin-top: 0.875rem;
