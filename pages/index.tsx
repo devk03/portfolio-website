@@ -8,7 +8,7 @@ const work = [
   {
     name: "Palo Alto Networks",
     url: "https://www.paloaltonetworks.com/",
-    detail: "Building AI agents for security operations and BI.",
+    detail: "Building AI agents for security and enterprise service management.",
   },
   {
     name: "Console",
@@ -28,7 +28,7 @@ const work = [
   {
     name: "SkySpecs",
     url: "https://skyspecs.com/",
-    detail: "Wind farm analytics, large-scale data queries, and cloud infrastructure.",
+    detail: "Worked on wind farm analytics, large-scale data queries, and cloud infrastructure.",
   },
 ];
 
